@@ -1,0 +1,43 @@
+# Kushal Yarlagadda
+
+> AI full-stack developer in Bengaluru (Bangalore), India. Software Engineer I at HashedIn by Deloitte since April 2026, and Software Engineer Associate there from January to April 2026. Industry experience: since January 2026 (11 months as of December 2026). Builds LLM agents (multi-agent LangGraph, MCP, RAG with pgvector, Langfuse) and full-stack applications (Python/FastAPI, Java/Spring Boot, Angular, React, Next.js). Currently uses LLM-assisted analysis to recover what legacy enterprise services (Java, DB2, stored procedures, mainframe, Excel VBA) actually do, ahead of their modernization.
+
+Last updated: 2026-12-08.
+
+Client engagements are described by method and technology only; client, sector and platform names are not disclosed.
+
+- [Résumé (PDF)](https://kushalyarlagadda.in/resume.pdf)
+- [Homepage](https://kushalyarlagadda.in/): work, builds, skills, experience, research
+- Email: kushal@kushalyarlagadda.in
+- [LinkedIn](https://www.linkedin.com/in/kushalyarlagadda/)
+- [GitHub](https://github.com/kushal1729)
+
+## Work
+
+- Mining two legacy services (current, HashedIn by Deloitte client engagement): sole engineer taking a Java middleware service (through DB2 and stored procedures into mainframe transactions) and an Excel VBA ribbon tool from source code to client-validated use cases and dependency maps. Every model claim must point to a file, procedure or query.
+- Frontend for an agent-opportunity platform (finished, client engagement): Angular 21, TypeScript, RxJS; feature development, modular architecture, performance optimisation.
+- Product-to-code agents (2026, built at HashedIn by Deloitte as a Software Engineer Associate, on an evaluation brief): 14-node LangGraph pipeline from product requirement to epics, stories, specs and tested Python code, with human approval gates, a Postgres checkpointer, pgvector retrieval, MCP servers, Langfuse tracing, a Next.js workbench and Playwright end-to-end tests; LLM calls through the Groq API.
+- Software Engineer Associate (Jan to Apr 2026): six systems end to end across Python/FastAPI, Java/Spring Boot, Node.js, Angular/NgRx, React and Azure Databricks/PySpark.
+
+## Research
+
+- [CNN-based ECG signal analysis for anomalous heartbeat detection](https://doi.org/10.1109/INDISCON66021.2025.11251818), IEEE INDISCON 2025: 97% test accuracy.
+- [Handheld device for medicinal plant identification](https://doi.org/10.1109/INCIP64058.2025.11019308), IEEE INCIP 2025: 96 species offline on a Raspberry Pi.
+- [Gradient-free neuromorphic image recognition](https://github.com/kushal1729/Gradient-Free-Neuromorphic-Image-Recognition-Architecture-Driven-by-Measured-Memristor) (2026): STDP spiking network under measured memristor dynamics, 66.07% on CIFAR-10.
+- Technical reviewer for IEEE INDISCON and CVMI (2025).
+
+## Certifications
+
+- [Claude Certified Architect – Professional](https://www.credly.com/badges/2f588523-6324-42de-9817-9a772e26c02d/public_url) (Anthropic)
+- [Claude Certified Architect – Foundations](https://www.credly.com/badges/0ca63f42-431a-4c36-a6f6-f5d45e580fd5/public_url), [Developer – Foundations](https://www.credly.com/badges/c9aa43eb-349d-4c1f-b056-b186daad9005/public_url), [Associate – Foundations](https://www.credly.com/badges/04381f92-cc62-4bfa-bcdc-0f04aefb68d6/public_url) (Anthropic)
+- [Oracle Cloud Infrastructure 2025 Certified Data Science Professional](https://catalog-education.oracle.com/ords/certview/sharebadge?id=0311806CEE025B84C0F7C9B1322847144E8FC832364C6B9F357303F69C8C4616)
+
+## Education
+
+- BS in Data Science and Applications, Indian Institute of Technology Madras (online, 2024 to present), CGPA 9.17
+- B.Tech, Computer and Communication Engineering, Amrita Vishwa Vidyapeetham (2022 to 2026), CGPA 8.43; minor in Data Science, 9.1
+
+## Writing
+
+- [What I ask a codebase before I ask anyone about it](https://kushalyarlagadda.in/writing/what-i-ask-a-codebase-first)
+- [The documentation describes a system that no longer exists](https://kushalyarlagadda.in/writing/documentation-describes-a-system-that-no-longer-exists)

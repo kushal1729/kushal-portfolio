@@ -37,7 +37,7 @@ export default function Home() {
               <p className="hero-now">{site.now}</p>
               <p className="hero-role">
                 {site.role} at {site.employer}, {site.location}. Six systems
-                built in a four-month internship; two IEEE papers before that.
+                built in my first four months there; two IEEE papers before that.
               </p>
               <div className="hero-actions">
                 <a className="btn" href="#work">
@@ -76,7 +76,7 @@ export default function Home() {
           <header className="section-head">
             <h2 id="builds-title">Things I&apos;ve built</h2>
             <p>
-              Built from an empty repository during my internship, across
+              Built from an empty repository in my first four months at HashedIn, across
               Python, Java, Node, Angular, Next.js and Databricks, and the
               research before it.
             </p>

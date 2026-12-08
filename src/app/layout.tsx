@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Mona_Sans, Martian_Mono } from "next/font/google";
 import { site } from "@/lib/site";
+import { recognition } from "@/content/profile";
 import "./globals.css";
 
 /* One variable family does all the talking; its width axis gives data its
@@ -111,10 +112,31 @@ const personSchema = {
     "Spiking neural networks",
   ],
   worksFor: { "@type": "Organization", name: site.employer },
+  address: {
+    "@type": "PostalAddress",
+    addressLocality: "Bengaluru",
+    addressRegion: "Karnataka",
+    addressCountry: "IN",
+  },
   alumniOf: [
     { "@type": "CollegeOrUniversity", name: "Amrita Vishwa Vidyapeetham" },
-    { "@type": "CollegeOrUniversity", name: "IIT Madras" },
+    {
+      "@type": "CollegeOrUniversity",
+      name: "Indian Institute of Technology Madras",
+      alternateName: "IIT Madras",
+    },
   ],
+  /* Each certification with its verification page, so a crawler can check it rather than trust it. */
+  hasCredential: recognition
+    .filter((r) => r.kind === "Certification")
+    .flatMap((r) =>
+      (r.links ?? []).map((link) => ({
+        "@type": "EducationalOccupationalCredential",
+        credentialCategory: "certification",
+        name: r.what === "Anthropic Claude Certified" ? `Claude Certified ${link.label}` : r.what,
+        url: link.href,
+      })),
+    ),
   sameAs: [site.github, site.linkedin],
 };
 

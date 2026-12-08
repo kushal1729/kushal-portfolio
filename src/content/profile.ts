@@ -82,7 +82,7 @@ export const cases: Case[] = [
     id: "product-to-code",
     group: "built",
     title: "Product-to-code agents",
-    context: "Inspired by my internship evaluation project at HashedIn by Deloitte, 2026",
+    context: "Inspired by my evaluation project at HashedIn by Deloitte, 2026",
     summary:
       "A full-stack multi-agent system that turns a product requirement into epics, user stories, technical specifications and tested Python code. A person approves, rejects or redirects the agents at every stage, and every file can be traced back to the requirement it came from.",
     points: [
@@ -148,7 +148,7 @@ export const builds: Build[] = [
   {
     id: "devex",
     name: "Developer experience platform",
-    when: "Internship, 2026",
+    when: "HashedIn by Deloitte, 2026",
     body: "Internal engineering insights: GitHub activity tracking, anonymous pulse surveys, and role-based views for developers, managers, admins and stakeholders.",
     stack: ["Python", "FastAPI", "React", "PostgreSQL"],
     tags: ["backend", "frontend"],
@@ -156,7 +156,7 @@ export const builds: Build[] = [
   {
     id: "home-api",
     name: "Home Solutions REST API",
-    when: "Internship, 2026",
+    when: "HashedIn by Deloitte, 2026",
     body: "Role-based API for customers, experts and admins with JWT auth, a full payment lifecycle and an expert approval flow. Over 80% test coverage, documented in Swagger.",
     stack: ["Java 17", "Spring Boot 3", "PostgreSQL", "JUnit 5", "Mockito"],
     tags: ["backend"],
@@ -164,7 +164,7 @@ export const builds: Build[] = [
   {
     id: "housemate",
     name: "HouseMate booking app",
-    when: "Internship, 2026",
+    when: "HashedIn by Deloitte, 2026",
     body: "Customer and expert single-page app: a five-slice NgRx store, a four-step booking wizard, card, UPI and net-banking payments, English and Hindi, and WCAG AA accessibility.",
     stack: ["Angular 19", "NgRx", "RxJS", "Karma"],
     tags: ["frontend"],
@@ -172,7 +172,7 @@ export const builds: Build[] = [
   {
     id: "helpdesk",
     name: "IT help desk platform",
-    when: "Internship, 2026",
+    when: "HashedIn by Deloitte, 2026",
     body: "Ticket management with role-based dashboards and real-time status tracking. Over 80% test coverage.",
     stack: ["Node.js", "Express", "React", "Jest", "Vite"],
     tags: ["backend", "frontend"],
@@ -180,7 +180,7 @@ export const builds: Build[] = [
   {
     id: "medallion",
     name: "Medallion data pipelines",
-    when: "Internship, 2026",
+    when: "HashedIn by Deloitte, 2026",
     body: "Bronze, silver and gold layers with SCD type 1 and 2, change data capture and star-schema modelling, orchestrated through Data Factory and Databricks job clusters.",
     stack: ["Azure Databricks", "PySpark", "Delta Lake", "ADF"],
     tags: ["data"],
@@ -257,7 +257,7 @@ export const experience: Role[] = [
   },
   {
     when: "Jan – Apr 2026",
-    title: "Software Engineer Intern",
+    title: "Software Engineer Associate",
     org: "HashedIn by Deloitte",
     place: "Bengaluru",
     body: "Built six systems end to end across Python, Java, Node, Angular, Next.js and Databricks, including the product-to-code agents.",
